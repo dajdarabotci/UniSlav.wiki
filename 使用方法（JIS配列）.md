@@ -2,7 +2,7 @@
 
 UniSlav Manager では UniSlav の起動・終了の切り替えや個人用の設定を行なうことができます。
 
-<img src="./images/UniSlav_Manager.png" alt="UniSlav Manager の画面" width="70%" />
+<img src="./images/UniSlav_Manager.png" alt="UniSlav Manager の画面" width="50%" />
 
 ### ショートカットキーの設定
 
@@ -35,7 +35,7 @@ UniSlav Manager では UniSlav の起動・終了の切り替えや個人用の�
 
 ### 起動/終了の切り替え
 
-<img src="./images/UniSlav_switch.webp" alt="UniSlav の起動/終了ボタン" width="70%" />
+<img src="./images/UniSlav_switch.webp" alt="UniSlav の起動/終了ボタン" width="40%" />
 
 ## UniSlav
 
