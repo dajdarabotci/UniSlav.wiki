@@ -34,7 +34,7 @@ By checking the box, UniSlav will automatically start the next time you boot you
 
 ### Toggle Startup/Shutdown
 
-<img src="./images/UniSlav_switch.webp" alt="UniSlav Startup/Shutdown button" width="70%" />
+<img src="./images/UniSlav_switch.webp" alt="UniSlav Startup/Shutdown button" width="40%" />
 
 ## UniSlav
 
