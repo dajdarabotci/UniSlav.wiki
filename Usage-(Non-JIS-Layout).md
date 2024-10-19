@@ -128,7 +128,7 @@ By checking the box, UniSlav will automatically start the next time you boot you
         <td>Tilde (U+0303)</td>
     </tr>
     <tr>
-        <td>Ctrl + &lbrack;</td>
+        <td>Ctrl + [</td>
         <td>À à</td>
         <td>È è</td>
         <td>Ì ì</td>
@@ -138,7 +138,7 @@ By checking the box, UniSlav will automatically start the next time you boot you
         <td>Grave (U+0300)</td>
     </tr>
     <tr>
-        <td>Ctrl + &rbrack;</td>
+        <td>Ctrl + ]</td>
         <td>Ȁ ȁ</td>
         <td>Ȅ ȅ</td>
         <td>Ȉ ȉ</td>
@@ -148,7 +148,7 @@ By checking the box, UniSlav will automatically start the next time you boot you
         <td>Double grave (U+030F)</td>
     </tr>
     <tr>
-        <td>Ctrl + &bsol;</td>
+        <td>Ctrl + \</td>
         <td>Æ æ</td>
         <td>Ə ə</td>
         <td>Į į</td>
