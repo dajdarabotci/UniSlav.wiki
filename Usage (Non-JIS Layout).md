@@ -2,7 +2,7 @@
 
 With UniSlav Manager, you can toggle the startup and shutdown of UniSlav, as well as configure personal settings.
 
-<img src="../images/UniSlav_Manager_en.png" alt="UniSlav Manager screen" width="80%" />
+<img src="./images/UniSlav_Manager_en.png" alt="UniSlav Manager screen" width="80%" />
 
 ### Shortcut Key Settings
 
@@ -34,7 +34,7 @@ By checking the box, UniSlav will automatically start the next time you boot you
 
 ### Toggle Startup/Shutdown
 
-<img src="../images/UniSlav_switch.webp" alt="UniSlav Startup/Shutdown button" width="70%" />
+<img src="./images/UniSlav_switch.webp" alt="UniSlav Startup/Shutdown button" width="70%" />
 
 ## UniSlav
 
@@ -50,14 +50,14 @@ By checking the box, UniSlav will automatically start the next time you boot you
 - **Activation Method**: Ctrl + 1 (default)  
 - **Languages**: Russian, Ukrainian, Rusyn, Belarusian, Bulgarian, Macedonian, Serbian, etc.
 
-![Slavic Cyrillic keyboard layout](../images/cyrl.png)
+![Slavic Cyrillic keyboard layout](./images/cyrl.png)
 
 ### Slavic Latin
 
 - **Activation Method**: Ctrl + 1 (press again after activating Slavic Cyrillic)  
 - **Languages**: Polish, Czech, Slovak, Croatian, Slovenian, Proto-Slavic, etc.
 
-![Slavic Latin keyboard layout](../images/latn.png)
+![Slavic Latin keyboard layout](./images/latn.png)
 
 <!--blue: 517aff-->
 <!--red: ff5d5d-->
@@ -184,11 +184,11 @@ By checking the box, UniSlav will automatically start the next time you boot you
 - **Activation Method**: Ctrl + 2 (default)
 - **Languages**: Church Slavonic
 
-![Early Cyrillic keyboard layout](../images/cyrs.png)
+![Early Cyrillic keyboard layout](./images/cyrs.png)
 
 ## Glagolitic
 
-![Glagolitic keyboard layout](../images/glag.png)
+![Glagolitic keyboard layout](./images/glag.png)
 
 - **Activation Method**: Ctrl + 2 (press again after activating Early Cyrillic)
 - **Languages**: Church Slavonic

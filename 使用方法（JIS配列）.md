@@ -2,7 +2,7 @@
 
 UniSlav Manager では UniSlav の起動・終了の切り替えや個人用の設定を行なうことができます。
 
-<img src="../images/UniSlav_Manager.png" alt="UniSlav Manager の画面" width="70%" />
+<img src="./images/UniSlav_Manager.png" alt="UniSlav Manager の画面" width="70%" />
 
 ### ショートカットキーの設定
 
@@ -35,7 +35,7 @@ UniSlav Manager では UniSlav の起動・終了の切り替えや個人用の�
 
 ### 起動/終了の切り替え
 
-<img src="../images/UniSlav_switch.webp" alt="UniSlav の起動/終了ボタン" width="70%" />
+<img src="./images/UniSlav_switch.webp" alt="UniSlav の起動/終了ボタン" width="70%" />
 
 ## UniSlav
 
@@ -49,14 +49,14 @@ UniSlav Manager では UniSlav の起動・終了の切り替えや個人用の�
 - **起動方法**：Ctrl + 1（初期設定）  
 - **言語**：ロシア語、ウクライナ語、ルシン語、ベラルーシ語、ブルガリア語、マケドニア語、セルビア語など
 
-![Slavic Cyrillic keyboard layout](../images/cyrl.png)
+![Slavic Cyrillic keyboard layout](./images/cyrl.png)
 
 ### Slavic Latin
 
 - **起動方法**：Ctrl + 1（Slavic Cyrillic 起動後に再度押す）
 - **言語**：ポーランド語、チェコ語、スロヴァキア語、クロアチア語、スロヴェニア語、スラヴ祖語など
 
-![Slavic Latin keyboard layout](../images/latn.png)
+![Slavic Latin keyboard layout](./images/latn.png)
 
 <table>
     <caption>その他のダイアクリティカル・マーク付き文字</caption>
@@ -180,13 +180,13 @@ UniSlav Manager では UniSlav の起動・終了の切り替えや個人用の�
 - **起動方法**：Ctrl + 2（初期設定）
 - **言語**：教会スラヴ語
 
-![Early Cyrillic keyboard layout](../images/cyrs.png)
+![Early Cyrillic keyboard layout](./images/cyrs.png)
 
 ### Glagolitic
 
 - **起動方法**：Ctrl + 2（Early Cyrillic 起動後に再度押す）
 - **言語**：教会スラヴ語
 
-![Glagolitic keyboard layout](../images/glag.png)
+![Glagolitic keyboard layout](./images/glag.png)
 
 配列は Early Cyrillic のキリル文字を対応するグラゴル文字に置き換えたものになっています。
