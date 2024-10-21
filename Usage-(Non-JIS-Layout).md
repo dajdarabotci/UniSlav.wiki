@@ -2,7 +2,7 @@
 
 With UniSlav Manager, you can toggle the startup and shutdown of UniSlav, as well as configure personal settings.
 
-<img src="./images/UniSlav_Manager_en.png" alt="UniSlav Manager screen" width="50%" />
+<img src="./images/UniSlav_Manager_en.png" alt="UniSlav Manager screen" width="400" />
 
 ### Shortcut Key Settings
 
@@ -34,7 +34,7 @@ By checking the box, UniSlav will automatically start the next time you boot you
 
 ### Toggle Startup/Shutdown
 
-<img src="./images/UniSlav_switch.webp" alt="UniSlav Startup/Shutdown button" width="40%" />
+<img src="./images/UniSlav_switch.webp" alt="UniSlav Startup/Shutdown button" width="400" />
 
 ## UniSlav
 

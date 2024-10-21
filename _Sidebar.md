@@ -1,4 +1,4 @@
-## Wiki
+## Wiki[🏝️🏄](https://en.wiktionary.org/wiki/wiki#Hawaiian)
 
 - [Home](./)
 
